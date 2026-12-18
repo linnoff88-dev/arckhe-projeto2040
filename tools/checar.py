@@ -11,7 +11,7 @@ FOLHAS = {
                  "05-meu-primeiro-robo", "06-o-que-os-outros-querem", "07-projeto-de-6-semanas"],
 }
 PROIBIDO = [r"McCoy", r"First Movers", r"cdt39qq", r"40\s*(a|-|–)\s*60\s*%", r"\bMIT\b(?!\.edu)", r"Stanford", r"neurocientist", r"viver até 100", r"garante"]
-RODAPE = "https://inematds.github.io/projeto2040/guia/"
+RODAPE = "https://linnoff88-dev.github.io/arckhe-projeto2040/guia/"
 falhas, n = [], 0
 
 

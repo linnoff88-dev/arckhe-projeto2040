@@ -2,7 +2,7 @@
 
 > Não tenha medo do futuro. A gente vai construir ele.
 
-É o jeito que o Nei, do INEMA, usa para ensinar os filhos dele. Nada de matéria nova nem de curso caro: é uma forma de olhar o mundo junto com a criança e transformar cada curiosidade em algo construído.
+É o jeito que o Nei, do ARCKHÉ AI, usa para ensinar os filhos dele. Nada de matéria nova nem de curso caro: é uma forma de olhar o mundo junto com a criança e transformar cada curiosidade em algo construído.
 
 ## A base de todo dia
 
@@ -37,4 +37,4 @@
 - **Nada de nota.** O placar é dela, para ver o próprio avanço, nunca para comparar com o irmão ou o colega.
 
 ---
-Projeto 2040 · grátis no INEMA.CLUB · https://inematds.github.io/projeto2040/guia/
+Projeto 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-projeto2040/guia/

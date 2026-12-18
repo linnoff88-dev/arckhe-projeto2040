@@ -1,23 +1,23 @@
 # Project 2040
 
-[![Project 2040](guia/assets/banner-en.jpg)](https://inematds.github.io/projeto2040/guia/en/)
+[![Project 2040](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-projeto2040/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-A child born today will be 14 in 2040, in a world with fewer diplomas, fewer offices, and fewer retirements. Project 2040 is for parents of children ages 6 to 14 who want their kids to reach that year feeling excited about the future instead of afraid of it. It shows what a Tuesday in 2040 might look like through images and introduces the Builder’s Cycle, a method created by Nei from INEMA, with 7 challenges to do at home involving real-world tasks, AI, and robotics. Just print them out. The first 4 challenges are free.
+A child born today will be 14 in 2040, in a world with fewer diplomas, fewer offices, and fewer retirements. Project 2040 is for parents of children ages 6 to 14 who want their kids to reach that year feeling excited about the future instead of afraid of it. It shows what a Tuesday in 2040 might look like through images and introduces the Builder’s Cycle, a method created by Nei from ARCKHÉ AI, with 7 challenges to do at home involving real-world tasks, AI, and robotics. Just print them out. The first 4 challenges are free.
 
 ## 📖 User guide
 
-The complete guide illustrates what life in 2040 could look like. **https://inematds.github.io/projeto2040/guia/en/**
+The complete guide illustrates what life in 2040 could look like. **https://linnoff88-dev.github.io/arckhe-projeto2040/guia/en/**
 
-Printable challenges **https://inematds.github.io/projeto2040/desafios/imprimir/**
+Printable challenges **https://linnoff88-dev.github.io/arckhe-projeto2040/desafios/imprimir/**
 
 ## To get started, paste this into your AI assistant
 
 ```
-Read Project 2040 at https://github.com/inematds/projeto2040 (the README, the method in desafios/00-o-metodo.md, and the 7 challenges). My child is [age] years old and likes [what they like]. In plain language: 1) explain the Builder’s Cycle to me in 5 lines; 2) choose the first 3 challenges for my child, starting with the free ones, and tell me why you chose them; 3) make a schedule for the first month with 30-minute sessions, 3 times a week; 4) adapt the first challenge to my child’s interests. For every AI activity, I’ll sit beside my child and do the typing. Don’t make up numbers. Treat 2040 as a scenario, not a prediction.
+Read Project 2040 at https://github.com/linnoff88-dev/arckhe-projeto2040 (the README, the method in desafios/00-o-metodo.md, and the 7 challenges). My child is [age] years old and likes [what they like]. In plain language: 1) explain the Builder’s Cycle to me in 5 lines; 2) choose the first 3 challenges for my child, starting with the free ones, and tell me why you chose them; 3) make a schedule for the first month with 30-minute sessions, 3 times a week; 4) adapt the first challenge to my child’s interests. For every AI activity, I’ll sit beside my child and do the typing. Don’t make up numbers. Treat 2040 as a scenario, not a prediction.
 ```
 
 ## The method and the challenges
@@ -35,13 +35,13 @@ Read Project 2040 at https://github.com/inematds/projeto2040 (the README, the me
 
 ## Where to download
 
-The challenges are ready to print and require no installer. Use the full repository at https://github.com/inematds/projeto2040.
+The challenges are ready to print and require no installer. Use the full repository at https://github.com/linnoff88-dev/arckhe-projeto2040.
 
-For families already using the [Vida 2040](https://inematds.github.io/vida2040/guia/) planning kit, Project 2040 is the hands-on part where children get to build things.
+For families already using the [Vida 2040](https://linnoff88-dev.github.io/arckhe-projeto2040/guia/) planning kit, Project 2040 is the hands-on part where children get to build things.
 
 ## Three views
 
-- **Roadmap** · The [guide](https://inematds.github.io/projeto2040/guia/en/) shows the vision for 2040, the method, and the steps along the way.
+- **Roadmap** · The [guide](https://linnoff88-dev.github.io/arckhe-projeto2040/guia/en/) shows the vision for 2040, the method, and the steps along the way.
 - **Playbook** · Each challenge has its own step-by-step instructions. There’s no system to build.
 - **Kit** · This repository includes the challenges in Markdown, the printable page, and the test suite.
 
@@ -65,4 +65,4 @@ For families already using the [Vida 2040](https://inematds.github.io/vida2040/g
 - **Files** · `desafios/*.md` (content), `desafios/imprimir/index.html` (generated), `guia/` (the guide page), `tools/montar_impressao.py` (Markdown → HTML for A4), and `tools/checar.py` (the test suite).
 - **Tests** · `python3 tools/checar.py` verifies that the method and all 7 challenges exist, that each challenge includes age, time, materials, a question, a mission, a scoreboard, a “what to show” section, and a footer linking to the guide, that there are no unsourced numbers or prohibited names, and that the printable page has one sheet per challenge.
 
-MIT license. Free at [INEMA.CLUB](https://inema.club).
+MIT license. Free at [ARCKHÉ AI](https://arckhe).

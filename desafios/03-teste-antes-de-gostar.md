@@ -42,4 +42,4 @@ Uma página no portfólio com uma foto ou print de cada experimento, o placar e 
 O experimento escolhido vira o ponto de partida do Desafio 7 (o projeto de 6 semanas). Repetir o teste a cada ano: o gosto muda, e tudo bem.
 
 ---
-Projeto 2040 · grátis no INEMA.CLUB · https://inematds.github.io/projeto2040/guia/
+Projeto 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-projeto2040/guia/

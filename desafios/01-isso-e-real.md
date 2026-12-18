@@ -21,7 +21,7 @@ Todo dia aparece no celular um vídeo incrível: um robô que faz tudo sozinho, 
 
 ## Se o vídeo for de robô
 
-Use o checklist do **Robô pela peça** (https://inematds.github.io/robo-pela-peca/): três perguntas para descobrir o que o robô faz de verdade, olhando o que está preso nele.
+Use o checklist do **Robô pela peça** (https://linnoff88-dev.github.io/arckhe-projeto2040/robo-pela-peca/): três perguntas para descobrir o que o robô faz de verdade, olhando o que está preso nele.
 
 ## O placar
 
@@ -40,4 +40,4 @@ Um "jornal do detetive" de uma página: os 3 casos, o veredito e a dica que mais
 Repetir a cada mês com 1 vídeo novo. Quando ficar fácil, a criança passa a ser a detetive da família: os adultos trazem os vídeos para ela.
 
 ---
-Projeto 2040 · grátis no INEMA.CLUB · https://inematds.github.io/projeto2040/guia/
+Projeto 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-projeto2040/guia/

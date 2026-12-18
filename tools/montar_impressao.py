@@ -101,10 +101,10 @@ li.num{{list-style:none;margin-left:-18px}} li.sub{{margin-left:24px;list-style:
 </style></head><body>
 <section class="capa"><h1>Projeto 2040</h1>
 <p>Não tenha medo do futuro: a gente vai construir ele. O método e os 7 desafios de mundo real, IA e robótica, para fazer em casa (ou na turma) com um adulto.</p>
-<p class="naoimprime"><button onclick="window.print()">🖨️ Imprimir tudo</button> · Guia: <a href="https://inematds.github.io/projeto2040/guia/">inematds.github.io/projeto2040/guia</a></p>
+<p class="naoimprime"><button onclick="window.print()">🖨️ Imprimir tudo</button> · Guia: <a href="https://linnoff88-dev.github.io/arckhe-projeto2040/guia/">https://linnoff88-dev.github.io/arckhe-projeto2040/guia</a></p>
 {''.join(indice)}</section>
 {''.join(partes)}
-<p class="naoimprime">Projeto 2040 · grátis no <a href="https://inema.club">INEMA.CLUB</a></p>
+<p class="naoimprime">Projeto 2040 · grátis no <a href="https://arckhe">ARCKHÉ AI</a></p>
 </body></html>
 """
     destino = RAIZ / "desafios" / "imprimir" / "index.html"

@@ -33,15 +33,15 @@ Robô de filme anda, fala e pensa sozinho. Robô de verdade é feito de partes s
 
 Um vídeo curto do robô andando e uma foto por dentro, com as partes apontadas: motor, pilha, interruptor. Vai para o portfólio.
 
-## O próximo degrau, com o INEMA
+## O próximo degrau, com o ARCKHÉ AI
 
 | Se a criança quiser… | Vá para | O que é |
 |---|---|---|
-| fazer o robô decidir sozinho | **Robótica do Zero ao Expert** (https://inematds.github.io/robot/) | Curso grátis: começa no primeiro LED numa plaquinha ESP32 e chega a um carrinho que desvia de obstáculos. |
-| um robô que conversa | **Robô de chaveiro** (https://inematds.github.io/robo-chaveiro/) | Um bichinho de bolso que conversa por voz, com os pais no controle. Peças por cerca de R$ 132, e precisa de um computador de casa ligado como "cérebro": é um projeto para um adulto com jeito para tecnologia montar com a criança. |
-| um robô de estimação para imprimir | **Robôs impressos** (https://inematds.github.io/robos-impressos/) | Arquivos de um dinossauro, uma capivara e robôs quadrados para impressora 3D. Atenção: é um projeto digital, conferido por programa, que ainda não foi impresso nem montado de verdade. |
-| saber se um robô de vídeo é real | **Robô pela peça** (https://inematds.github.io/robo-pela-peca/) | Três perguntas para descobrir o que o robô faz de verdade. |
-| comprar um robô de IA pronto | **Robô de IA para criança** (https://inematds.github.io/robo-ia-crianca/) | O que saber antes de comprar: muitos mandam a voz da criança para servidores fora do país. |
+| fazer o robô decidir sozinho | **Robótica do Zero ao Expert** (https://linnoff88-dev.github.io/arckhe-projeto2040/robot/) | Curso grátis: começa no primeiro LED numa plaquinha ESP32 e chega a um carrinho que desvia de obstáculos. |
+| um robô que conversa | **Robô de chaveiro** (https://linnoff88-dev.github.io/arckhe-projeto2040/robo-chaveiro/) | Um bichinho de bolso que conversa por voz, com os pais no controle. Peças por cerca de R$ 132, e precisa de um computador de casa ligado como "cérebro": é um projeto para um adulto com jeito para tecnologia montar com a criança. |
+| um robô de estimação para imprimir | **Robôs impressos** (https://linnoff88-dev.github.io/arckhe-projeto2040/robos-impressos/) | Arquivos de um dinossauro, uma capivara e robôs quadrados para impressora 3D. Atenção: é um projeto digital, conferido por programa, que ainda não foi impresso nem montado de verdade. |
+| saber se um robô de vídeo é real | **Robô pela peça** (https://linnoff88-dev.github.io/arckhe-projeto2040/robo-pela-peca/) | Três perguntas para descobrir o que o robô faz de verdade. |
+| comprar um robô de IA pronto | **Robô de IA para criança** (https://linnoff88-dev.github.io/arckhe-projeto2040/robo-ia-crianca/) | O que saber antes de comprar: muitos mandam a voz da criança para servidores fora do país. |
 
 ---
-Projeto 2040 · grátis no INEMA.CLUB · https://inematds.github.io/projeto2040/guia/
+Projeto 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-projeto2040/guia/

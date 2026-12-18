@@ -33,7 +33,7 @@ O "programa da manhã" final, desenhado como um fluxograma com setas, pendurado 
 
 ## Próximo degrau
 
-O mesmo programa, agora num robô de verdade: no **Robótica do Zero ao Expert** (https://inematds.github.io/robot/) o primeiro passo é acender um LED com uma sequência de instruções. É a mesma ideia, só que na placa.
+O mesmo programa, agora num robô de verdade: no **Robótica do Zero ao Expert** (https://linnoff88-dev.github.io/arckhe-projeto2040/robot/) o primeiro passo é acender um LED com uma sequência de instruções. É a mesma ideia, só que na placa.
 
 ---
-Projeto 2040 · grátis no INEMA.CLUB · https://inematds.github.io/projeto2040/guia/
+Projeto 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-projeto2040/guia/

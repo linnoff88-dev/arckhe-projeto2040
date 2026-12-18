@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-projeto2040/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projeto 2040 — seu filho animado com o futuro, não com medo: desafios de mundo real, IA e robótica</title>
 <meta name="description" content="Em 2040, quem nasce hoje terá 14 anos. Não tenha medo do futuro: construa ele com seu filho. O método e 7 desafios de mundo real, IA e robótica, grátis.">
 <meta property="og:title" content="Projeto 2040: não tenha medo do futuro, a gente vai construir ele">
-<meta property="og:description" content="A visão de 2040 em imagens, o Ciclo do Construtor e 7 desafios para fazer em casa com seu filho. Grátis no inema.club.">
-<meta property="og:image" content="https://inematds.github.io/projeto2040/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/projeto2040/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/projeto2040/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/projeto2040/guia/es/">
+<meta property="og:description" content="A visão de 2040 em imagens, o Ciclo do Construtor e 7 desafios para fazer em casa com seu filho. Grátis no arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-projeto2040/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-projeto2040/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-projeto2040/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-projeto2040/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -315,9 +316,7 @@
   <span class="marca">
     <a class="logo" href="#top">🚀 Projeto 2040</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções"><a href="#visao">2040</a><a href="#jeitos">3 degraus</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
@@ -340,7 +339,7 @@
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. Os 4 primeiros desafios custam zero: papel, fita e o celular da casa.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Para crianças de 6 a 14 anos, sempre com um adulto do lado.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Do papel à robótica, com os projetos abertos do INEMA.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Do papel à robótica, com os projetos abertos do ARCKHÉ AI.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="Menina de costas montando um carrinho robô de papelão ao lado de um adulto, numa manhã de sol" height="675" src="assets/hero.jpg" width="1200"/></figure>
@@ -389,15 +388,15 @@
 <article class="pub"><img alt="Mãe no sofá ao lado da filha, que está com o celular na mão" class="quem-img" height="507" loading="lazy" src="assets/quem-tela.jpg" width="760"/>
 <h3>Seu filho vive no celular</h3>
 <p>Ele assiste a tudo e não constrói nada. Você quer trocar parte da tela por desafios que ensinam a pensar, sem brigar.</p>
-<p class="usa">Comece por: <a href="https://github.com/inematds/projeto2040/blob/main/desafios/01-isso-e-real.md" target="_blank" rel="noopener">Isso é real?</a> · <a href="https://github.com/inematds/projeto2040/blob/main/desafios/02-o-robo-da-rotina.md" target="_blank" rel="noopener">O robô da rotina</a></p></article>
+<p class="usa">Comece por: <a href="https://github.com/linnoff88-dev/arckhe-projeto2040/blob/main/desafios/01-isso-e-real.md" target="_blank" rel="noopener">Isso é real?</a> · <a href="https://github.com/linnoff88-dev/arckhe-projeto2040/blob/main/desafios/02-o-robo-da-rotina.md" target="_blank" rel="noopener">O robô da rotina</a></p></article>
 <article class="pub"><img alt="Pai numa mesa com um carrinho de papelão e as mãos de uma criança mexendo nele" class="quem-img" height="507" loading="lazy" src="assets/quem-construir.jpg" width="760"/>
 <h3>Você quer construir junto</h3>
 <p>Seu filho pergunta "por quê?" o tempo todo e você quer transformar a curiosidade em coisas feitas: um robô, uma solução, uma primeira venda.</p>
-<p class="usa">Comece por: <a href="https://github.com/inematds/projeto2040/blob/main/desafios/05-meu-primeiro-robo.md" target="_blank" rel="noopener">Meu primeiro robô</a> · <a href="https://github.com/inematds/projeto2040/blob/main/desafios/06-o-que-os-outros-querem.md" target="_blank" rel="noopener">O que os outros querem?</a></p></article>
+<p class="usa">Comece por: <a href="https://github.com/linnoff88-dev/arckhe-projeto2040/blob/main/desafios/05-meu-primeiro-robo.md" target="_blank" rel="noopener">Meu primeiro robô</a> · <a href="https://github.com/linnoff88-dev/arckhe-projeto2040/blob/main/desafios/06-o-que-os-outros-querem.md" target="_blank" rel="noopener">O que os outros querem?</a></p></article>
 <article class="pub"><img alt="Educadora numa sala-oficina de escola, com bancadas e sucata ao fundo" class="quem-img" height="507" loading="lazy" src="assets/quem-turma.jpg" width="760"/>
 <h3>Você cuida de um grupo</h3>
 <p>Dá aula, coordena uma oficina ou um projeto social. Os mesmos desafios funcionam com a turma, em grupos de 3 ou 4.</p>
-<p class="usa">Comece por: <a href="https://github.com/inematds/projeto2040/blob/main/desafios/07-projeto-de-6-semanas.md" target="_blank" rel="noopener">O projeto de 6 semanas</a></p></article>
+<p class="usa">Comece por: <a href="https://github.com/linnoff88-dev/arckhe-projeto2040/blob/main/desafios/07-projeto-de-6-semanas.md" target="_blank" rel="noopener">O projeto de 6 semanas</a></p></article>
 </div>
 </div></section>
 
@@ -406,7 +405,7 @@
 <hr class="risco"/>
 <p class="kicker">Como funciona</p>
 <h2>Como usar o projeto, em 4 passos</h2>
-<p class="sub">Por trás dos passos está o Ciclo do Construtor, os 6 passos da arte acima: é o jeito que o Nei, do INEMA, usa para ensinar os filhos dele (mundo real, redes sociais, rotina, perseverança sem sofrer, diversão, testar antes de escolher e aprender a vender).</p>
+<p class="sub">Por trás dos passos está o Ciclo do Construtor, os 6 passos da arte acima: é o jeito que o Nei, do ARCKHÉ AI, usa para ensinar os filhos dele (mundo real, redes sociais, rotina, perseverança sem sofrer, diversão, testar antes de escolher e aprender a vender).</p>
 <div class="passos">
 <article class="passo">
 <header><span class="n">1</span><h3>Vocês olham a terça-feira de 2040 juntos</h3></header>
@@ -470,7 +469,7 @@
 <h3>Construir, mostrar e vender</h3>
 <p class="bom">Pôr a mão na massa, com robótica quando der, e descobrir o que os outros precisam.</p>
 <p class="mut">O carrinho com motor é o passo antes do robô. O robô que decide sozinho vem no curso grátis Robótica do Zero ao Expert, com peças compradas à parte.</p>
-<p><b>Desafio 5, Meu primeiro robô</b> (9 a 14 anos): um carrinho de papelão com motor, medido e melhorado, e depois os projetos de robótica do INEMA. <b>Desafio 6, O que os outros querem?</b> (10 a 14 anos): entrevistar 5 pessoas, resolver o problema mais comum e oferecer. <b>Desafio 7, O projeto de 6 semanas</b> (10 a 14 anos): junta tudo numa entrega de verdade, como o filtro de água da história.</p>
+<p><b>Desafio 5, Meu primeiro robô</b> (9 a 14 anos): um carrinho de papelão com motor, medido e melhorado, e depois os projetos de robótica do ARCKHÉ AI. <b>Desafio 6, O que os outros querem?</b> (10 a 14 anos): entrevistar 5 pessoas, resolver o problema mais comum e oferecer. <b>Desafio 7, O projeto de 6 semanas</b> (10 a 14 anos): junta tudo numa entrega de verdade, como o filtro de água da história.</p>
 <p class="analogia">Como no dia a dia: a barraca de limonada, só que começando pela pergunta "quem está com sede?".</p>
 <ul class="chips"><li>motorzinho R$ 20–40</li><li>até R$ 50 no projeto</li><li>6 semanas</li></ul>
 </div>
@@ -587,13 +586,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
 </div>
-<pre id="pedidoTxt">Leia o Projeto 2040 em https://github.com/inematds/projeto2040 (o README, o método em desafios/00-o-metodo.md e os 7 desafios). Meu filho tem [idade] anos e gosta de [o que ele gosta]. Em linguagem simples: 1) me explique o Ciclo do Construtor em 5 linhas; 2) escolha os 3 primeiros desafios para ele, começando pelos de custo zero, e diga por quê; 3) monte o calendário do primeiro mês com 30 minutos, 3 vezes por semana; 4) adapte o primeiro desafio ao gosto dele. Toda atividade com IA é comigo ao lado, eu digitando. Não invente números; 2040 é um cenário, não uma previsão.</pre>
+<pre id="pedidoTxt">Leia o Projeto 2040 em https://github.com/linnoff88-dev/arckhe-projeto2040 (o README, o método em desafios/00-o-metodo.md e os 7 desafios). Meu filho tem [idade] anos e gosta de [o que ele gosta]. Em linguagem simples: 1) me explique o Ciclo do Construtor em 5 linhas; 2) escolha os 3 primeiros desafios para ele, começando pelos de custo zero, e diga por quê; 3) monte o calendário do primeiro mês com 30 minutos, 3 vezes por semana; 4) adapte o primeiro desafio ao gosto dele. Toda atividade com IA é comigo ao lado, eu digitando. Não invente números; 2040 é um cenário, não uma previsão.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Quer só imprimir?</h3><p class="mut">O método e os 7 desafios estão numa página só, pronta para imprimir ou salvar em PDF: <a href="https://inematds.github.io/projeto2040/desafios/imprimir/" target="_blank" rel="noopener">abrir os desafios</a>.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: são desafios para imprimir. Tudo fica no repositório <a href="https://github.com/inematds/projeto2040" target="_blank" rel="noopener">github.com/inematds/projeto2040</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. Quem quiser mexer nos desafios acha como montar e conferir no <a href="https://github.com/inematds/projeto2040/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p></div>
+<div class="bloco"><h3>Quer só imprimir?</h3><p class="mut">O método e os 7 desafios estão numa página só, pronta para imprimir ou salvar em PDF: <a href="https://linnoff88-dev.github.io/arckhe-projeto2040/desafios/imprimir/" target="_blank" rel="noopener">abrir os desafios</a>.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: são desafios para imprimir. Tudo fica no repositório <a href="https://github.com/linnoff88-dev/arckhe-projeto2040" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-projeto2040</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. Quem quiser mexer nos desafios acha como montar e conferir no <a href="https://github.com/linnoff88-dev/arckhe-projeto2040/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -613,36 +612,36 @@
 <div class="numero"><b>R$ 0</b><span>é o custo dos 4 primeiros desafios: papel, fita e o celular da casa.</span></div>
 <div class="numero"><b>149 testes</b><span>conferem os 7 desafios e a versão para imprimir a cada mudança (todos passando em 18/12/2026).</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Fonte do número da Cetic.br, com link: <a href="https://github.com/inematds/projeto2040/blob/main/FONTES.md" target="_blank" rel="noopener">FONTES.md</a>.</p>
+<p class="sub" style="font-size:.93rem">Fonte do número da Cetic.br, com link: <a href="https://github.com/linnoff88-dev/arckhe-projeto2040/blob/main/FONTES.md" target="_blank" rel="noopener">FONTES.md</a>.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
 <p class="kicker">Perguntas</p>
 <h2>Perguntas antes de começar</h2>
 <div class="faq">
-<details><summary>Preciso entender de tecnologia?</summary><p>Não. Os 4 primeiros desafios são de papel e conversa. A robótica do degrau 3 começa com papelão e um motorzinho; os projetos mais técnicos do INEMA são para quando a criança pedir.</p></details>
+<details><summary>Preciso entender de tecnologia?</summary><p>Não. Os 4 primeiros desafios são de papel e conversa. A robótica do degrau 3 começa com papelão e um motorzinho; os projetos mais técnicos do ARCKHÉ AI são para quando a criança pedir.</p></details>
 <details><summary>Custa alguma coisa?</summary><p>O projeto é grátis e aberto. Os desafios 1 a 4 custam zero; o degrau 3 pede de R$ 20 a R$ 50 em material (estimativa). Se usar IA, é a da sua conta, gratuita ou paga.</p></details>
 <details><summary>Meu filho não gosta de tecnologia. Serve?</summary><p>Serve. O Ciclo do Construtor vale para qualquer gosto: olhar o mundo real, testar, focar, construir, medir e mostrar. O desafio 3 existe justamente para ela descobrir do que gosta.</p></details>
 <details><summary>E se ele desistir no meio?</summary><p>Faz parte. A regra é perseverança sem sofrer: treino curto, para quando virar choro, e comparar só com ele mesmo de ontem. Volte ao desafio na semana seguinte.</p></details>
-<details><summary>Qual a diferença para o kit Vida 2040?</summary><p>O <a href="https://inematds.github.io/vida2040/guia/" target="_blank" rel="noopener">Vida 2040</a> traz folhas de planejamento para pais e professores. O Projeto 2040 é a parte de fazer: a visão em imagens e os desafios para a criança.</p></details>
+<details><summary>Qual a diferença para o kit Vida 2040?</summary><p>O <a href="https://linnoff88-dev.github.io/arckhe-projeto2040/guia/" target="_blank" rel="noopener">Vida 2040</a> traz folhas de planejamento para pais e professores. O Projeto 2040 é a parte de fazer: a visão em imagens e os desafios para a criança.</p></details>
 <details><summary>Dá para fazer na escola?</summary><p>Dá. Os mesmos desafios funcionam em grupos de 3 ou 4, e o projeto de 6 semanas cabe num bimestre.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>O que o seu filho vai construir esta semana?</h2>
-<p>O Projeto 2040 é grátis no inema.club, direto na internet.</p>
+<p>O Projeto 2040 é grátis no arckhe, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
-<p class="tresv"><a href="https://inematds.github.io/projeto2040/desafios/imprimir/" target="_blank" rel="noopener">Os desafios para imprimir</a><a href="https://github.com/inematds/projeto2040" target="_blank" rel="noopener">O projeto no GitHub</a><a href="https://inematds.github.io/robot/" target="_blank" rel="noopener">Robótica do Zero ao Expert</a></p>
+<p class="tresv"><a href="https://linnoff88-dev.github.io/arckhe-projeto2040/desafios/imprimir/" target="_blank" rel="noopener">Os desafios para imprimir</a><a href="https://github.com/linnoff88-dev/arckhe-projeto2040" target="_blank" rel="noopener">O projeto no GitHub</a><a href="https://linnoff88-dev.github.io/arckhe-projeto2040/robot/" target="_blank" rel="noopener">Robótica do Zero ao Expert</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Projeto 2040 · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/projeto2040" target="_blank" rel="noopener">GitHub</a>
+    <span>Projeto 2040 · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-projeto2040" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

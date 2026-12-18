@@ -1,23 +1,23 @@
 # Projeto 2040
 
-[![Projeto 2040](guia/assets/banner.jpg)](https://inematds.github.io/projeto2040/guia/)
+[![Projeto 2040](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-projeto2040/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-Quem nasce hoje terá 14 anos em 2040, num mundo com menos diploma, menos escritório e menos aposentadoria. O Projeto 2040 é para pais e mães de crianças de 6 a 14 anos que querem que o filho chegue lá animado com o futuro, e não com medo dele. Ele mostra uma terça-feira de 2040 em imagens e traz o Ciclo do Construtor, o método do Nei, do INEMA, com 7 desafios de mundo real, IA e robótica para fazer em casa. Basta imprimir: os 4 primeiros desafios custam zero.
+Quem nasce hoje terá 14 anos em 2040, num mundo com menos diploma, menos escritório e menos aposentadoria. O Projeto 2040 é para pais e mães de crianças de 6 a 14 anos que querem que o filho chegue lá animado com o futuro, e não com medo dele. Ele mostra uma terça-feira de 2040 em imagens e traz o Ciclo do Construtor, o método do Nei, do ARCKHÉ AI, com 7 desafios de mundo real, IA e robótica para fazer em casa. Basta imprimir: os 4 primeiros desafios custam zero.
 
 ## 📖 Guia de uso
 
-Guia completo, com a visão de 2040 em imagens: **https://inematds.github.io/projeto2040/guia/**
+Guia completo, com a visão de 2040 em imagens: **https://linnoff88-dev.github.io/arckhe-projeto2040/guia/**
 
-Desafios para imprimir: **https://inematds.github.io/projeto2040/desafios/imprimir/**
+Desafios para imprimir: **https://linnoff88-dev.github.io/arckhe-projeto2040/desafios/imprimir/**
 
 ## Para começar, cole na sua IA
 
 ```
-Leia o Projeto 2040 em https://github.com/inematds/projeto2040 (o README, o método em desafios/00-o-metodo.md e os 7 desafios). Meu filho tem [idade] anos e gosta de [o que ele gosta]. Em linguagem simples: 1) me explique o Ciclo do Construtor em 5 linhas; 2) escolha os 3 primeiros desafios para ele, começando pelos de custo zero, e diga por quê; 3) monte o calendário do primeiro mês com 30 minutos, 3 vezes por semana; 4) adapte o primeiro desafio ao gosto dele. Toda atividade com IA é comigo ao lado, eu digitando. Não invente números; 2040 é um cenário, não uma previsão.
+Leia o Projeto 2040 em https://github.com/linnoff88-dev/arckhe-projeto2040 (o README, o método em desafios/00-o-metodo.md e os 7 desafios). Meu filho tem [idade] anos e gosta de [o que ele gosta]. Em linguagem simples: 1) me explique o Ciclo do Construtor em 5 linhas; 2) escolha os 3 primeiros desafios para ele, começando pelos de custo zero, e diga por quê; 3) monte o calendário do primeiro mês com 30 minutos, 3 vezes por semana; 4) adapte o primeiro desafio ao gosto dele. Toda atividade com IA é comigo ao lado, eu digitando. Não invente números; 2040 é um cenário, não uma previsão.
 ```
 
 ## O método e os desafios
@@ -35,13 +35,13 @@ Leia o Projeto 2040 em https://github.com/inematds/projeto2040 (o README, o mét
 
 ## Onde baixar
 
-Não há instalador: são desafios para imprimir. Use o repositório inteiro em https://github.com/inematds/projeto2040.
+Não há instalador: são desafios para imprimir. Use o repositório inteiro em https://github.com/linnoff88-dev/arckhe-projeto2040.
 
-Para as famílias que já usam o kit de planejamento [Vida 2040](https://inematds.github.io/vida2040/guia/), o Projeto 2040 é a parte prática: a da criança construir.
+Para as famílias que já usam o kit de planejamento [Vida 2040](https://linnoff88-dev.github.io/arckhe-projeto2040/guia/), o Projeto 2040 é a parte prática: a da criança construir.
 
 ## Três visões
 
-- **Roadmap:** o [guia](https://inematds.github.io/projeto2040/guia/), com a visão de 2040, o método e os degraus.
+- **Roadmap:** o [guia](https://linnoff88-dev.github.io/arckhe-projeto2040/guia/), com a visão de 2040, o método e os degraus.
 - **Playbook:** não se aplica. Não há sistema para construir; o "passo a passo" é cada desafio.
 - **Kit:** este repositório, com os desafios em Markdown, a página para imprimir e a suíte de conferência.
 
@@ -65,4 +65,4 @@ Para as famílias que já usam o kit de planejamento [Vida 2040](https://inematd
 - **Arquivos:** `desafios/*.md` (o conteúdo), `desafios/imprimir/index.html` (gerado), `guia/` (a página), `tools/montar_impressao.py` (Markdown → HTML para A4) e `tools/checar.py` (a suíte).
 - **Testes:** `python3 tools/checar.py` confere se o método e os 7 desafios existem, se cada desafio tem idade, tempo, material, pergunta, missão, placar e "para mostrar", o rodapé com o guia, a ausência de números sem fonte e de nomes proibidos, e se a página para imprimir está montada com uma folha por desafio.
 
-Licença MIT. Grátis no [INEMA.CLUB](https://inema.club).
+Licença MIT. Grátis no [ARCKHÉ AI](https://arckhe).

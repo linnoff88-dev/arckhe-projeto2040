@@ -49,4 +49,4 @@ Na terça-feira de 2040, a menina de 14 anos passa 6 semanas construindo um filt
 Este é o coração do portfólio: 6 semanas, uma entrega real, para alguém de fora da família, se possível. Guarde tudo, porque em 2040 o portfólio é o currículo.
 
 ---
-Projeto 2040 · grátis no INEMA.CLUB · https://inematds.github.io/projeto2040/guia/
+Projeto 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-projeto2040/guia/

@@ -42,4 +42,4 @@ O gráfico das 4 semanas no portfólio, com uma frase: "O que mais me ajudou foi
 Usar o mesmo placar no projeto de 6 semanas. Em 2040, quem sabe medir o próprio avanço aprende qualquer coisa nova sozinho, como o avô da nossa história, que já está na 5ª carreira.
 
 ---
-Projeto 2040 · grátis no INEMA.CLUB · https://inematds.github.io/projeto2040/guia/
+Projeto 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-projeto2040/guia/

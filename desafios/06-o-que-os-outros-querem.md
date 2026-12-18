@@ -40,4 +40,4 @@ Uma página no portfólio: o problema, a solução, o que as pessoas disseram e 
 Juntar este desafio com um dos de construção: a solução vira um objeto ou um robô simples. Isso é o projeto final de 6 semanas.
 
 ---
-Projeto 2040 · grátis no INEMA.CLUB · https://inematds.github.io/projeto2040/guia/
+Projeto 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-projeto2040/guia/
